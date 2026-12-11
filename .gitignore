@@ -1,0 +1,6 @@
+out/scene_*.mp4
+out/video_silent.mp4
+out/soundtrack.wav
+out/list.txt
+*.png
+__pycache__/
