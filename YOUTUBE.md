@@ -2,7 +2,9 @@
 
 ## File to upload
 `out/the_24_hour_hustle.mp4` — v3, 19.6 MB, 1280x720, 24fps, exactly 8:00.00, narrator voiceover + music.
-Thumbnail: `thumbnail_youtube.jpg` (1280x720, under 2 MB — meets YouTube's limit).
+Thumbnails (pick one, A/B test):
+- `thumbnail_youtube.jpg` — burst style: giant shocked Arlo + "I MADE $100 IN 24 HOURS" text
+- `thumbnail_scene.jpg` — scene style (Ink Explainer style): Arlo panicking, landlord pointing "RENT!", deadline clock, "$100 IN 24 HOURS?" text
 
 ## Title (pick one)
 1. `I Made $100 in 24 Hours (Impossible Challenge)`
